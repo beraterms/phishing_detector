@@ -1,0 +1,12 @@
+google.com
+paypal.com
+amazon.com
+rakuten.co.jp
+rakuten.com
+microsoft.com
+apple.com
+facebook.com
+instagram.com
+c.gle
+gstatic.com
+googleusercontent.com
